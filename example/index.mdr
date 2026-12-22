@@ -1,0 +1,13 @@
+```mdr
+import (
+    two "mdr-components-2"
+)
+```
+
+# mdr-components-2 example
+
+A library with a short module name, used from the folder above.
+
+Status: <two.Badge label="stable" kind="ok" /> <two.Badge label="beta" kind="warn" />
+
+<two.Badge label="v0.1.0" />
